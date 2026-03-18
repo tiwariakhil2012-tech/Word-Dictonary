@@ -1,0 +1,16 @@
+body
+{
+    background-image: url(../img/download.jpg);
+    background-size: cover;
+    
+    }
+    .mycard{
+
+        min-height: 400px;background: #c43232;
+        background: linear-gradient(183deg, rgba(196, 50, 50, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+    color:white;
+    border-radius: 30px;
+    margin-top: 10%;
+    box-sizing: border-box;
+    padding: 25px;
+    }
